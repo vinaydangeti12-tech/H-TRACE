@@ -1,0 +1,35 @@
+# H-TRACE — Python dependencies (Python 3.12)
+#
+# Covers both deliverables:
+#   * the research notebook  H_TRACE_Thesis.ipynb
+#   * the demonstrator app   app/server/app.py
+#
+# torch is a large download. For a CPU-only install (all this project needs):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# --- core scientific stack (research notebook + edge ML in the app) --------- #
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3          # Isolation Forest, One-Class SVM, metrics
+torch>=2.0                 # LSTM traffic forecaster
+matplotlib>=3.7            # figures
+seaborn>=0.12
+tabulate>=0.9
+
+# --- notebook runtime ------------------------------------------------------ #
+jupyter>=1.0
+ipykernel>=6.0
+
+# --- Gemini Regional Coordinator (the non-real-time AI tier) --------------- #
+# Unified Google Gen AI SDK: `from google import genai` (NOT google-generativeai).
+google-genai>=1.0
+google-adk>=1.0.0          # ADK agent hierarchy used by the demonstrator
+python-dotenv>=1.0         # reads GOOGLE_API_KEY from the project-root .env
+
+# --- demonstrator backend (Flask + SocketIO) ------------------------------- #
+flask>=3.0.0
+flask-cors>=4.0.0
+flask-socketio>=5.3.6
+python-socketio>=5.10.0
+requests>=2.31

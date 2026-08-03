@@ -1,0 +1,49 @@
+classifier,command,difficulty,gold,pred,correct
+Keyword baseline,Please save energy on the quiet night cells.,easy,save_energy,save_energy,1
+Keyword baseline,"Traffic is low overnight, reduce power consumption.",easy,save_energy,save_energy,1
+Keyword baseline,Put the idle sectors to sleep until morning.,easy,save_energy,save_energy,1
+Keyword baseline,It's 3am and barely anyone is connected — trim the power.,hard,save_energy,heal,0
+Keyword baseline,"Nobody's around, let's cut the electricity bill on those towers.",hard,save_energy,heal,0
+Keyword baseline,Switch off whatever we don't need right now to go green.,hard,save_energy,heal,0
+Keyword baseline,Dial things down for the night shift.,hard,save_energy,save_energy,1
+Keyword baseline,We want to be more sustainable when demand is minimal.,hard,save_energy,heal,0
+Keyword baseline,"Festival tonight, handle the peak capacity.",easy,max_capacity,max_capacity,1
+Keyword baseline,"Scale up, we expect very high traffic.",easy,max_capacity,max_capacity,1
+Keyword baseline,Keep all cells awake to handle the busy period.,easy,max_capacity,max_capacity,1
+Keyword baseline,The stadium is sold out tonight — don't let anything drop.,hard,max_capacity,save_energy,0
+Keyword baseline,"Huge crowd expected downtown, make sure everyone gets service.",hard,max_capacity,heal,0
+Keyword baseline,"New Year's Eve is going to hammer the network, be ready.",hard,max_capacity,heal,0
+Keyword baseline,Concert just let out and everyone's posting videos at once.,hard,max_capacity,heal,0
+Keyword baseline,"Give me maximum throughput, the area is slammed.",hard,max_capacity,heal,0
+Keyword baseline,"There is an outage, restore service.",easy,heal,heal,1
+Keyword baseline,"A cell has faulted, please self-heal it.",easy,heal,heal,1
+Keyword baseline,Fix the incident on the network now.,easy,heal,heal,1
+Keyword baseline,Customers in sector 3 are getting dropped calls.,hard,heal,heal,1
+Keyword baseline,"Something's gone dark on the east side, bring it back.",hard,heal,heal,1
+Keyword baseline,Users report no signal near the highway tower.,hard,heal,heal,1
+Keyword baseline,"That base station crashed again, get it running.",hard,heal,heal,1
+Keyword baseline,"Service is down for a whole neighbourhood, sort it out.",hard,heal,heal,1
+Gemini,Please save energy on the quiet night cells.,easy,save_energy,save_energy,1
+Gemini,"Traffic is low overnight, reduce power consumption.",easy,save_energy,save_energy,1
+Gemini,Put the idle sectors to sleep until morning.,easy,save_energy,save_energy,1
+Gemini,It's 3am and barely anyone is connected — trim the power.,hard,save_energy,save_energy,1
+Gemini,"Nobody's around, let's cut the electricity bill on those towers.",hard,save_energy,save_energy,1
+Gemini,Switch off whatever we don't need right now to go green.,hard,save_energy,save_energy,1
+Gemini,Dial things down for the night shift.,hard,save_energy,save_energy,1
+Gemini,We want to be more sustainable when demand is minimal.,hard,save_energy,save_energy,1
+Gemini,"Festival tonight, handle the peak capacity.",easy,max_capacity,max_capacity,1
+Gemini,"Scale up, we expect very high traffic.",easy,max_capacity,max_capacity,1
+Gemini,Keep all cells awake to handle the busy period.,easy,max_capacity,max_capacity,1
+Gemini,The stadium is sold out tonight — don't let anything drop.,hard,max_capacity,max_capacity,1
+Gemini,"Huge crowd expected downtown, make sure everyone gets service.",hard,max_capacity,max_capacity,1
+Gemini,"New Year's Eve is going to hammer the network, be ready.",hard,max_capacity,max_capacity,1
+Gemini,Concert just let out and everyone's posting videos at once.,hard,max_capacity,max_capacity,1
+Gemini,"Give me maximum throughput, the area is slammed.",hard,max_capacity,max_capacity,1
+Gemini,"There is an outage, restore service.",easy,heal,heal,1
+Gemini,"A cell has faulted, please self-heal it.",easy,heal,heal,1
+Gemini,Fix the incident on the network now.,easy,heal,heal,1
+Gemini,Customers in sector 3 are getting dropped calls.,hard,heal,heal,1
+Gemini,"Something's gone dark on the east side, bring it back.",hard,heal,heal,1
+Gemini,Users report no signal near the highway tower.,hard,heal,heal,1
+Gemini,"That base station crashed again, get it running.",hard,heal,heal,1
+Gemini,"Service is down for a whole neighbourhood, sort it out.",hard,heal,heal,1

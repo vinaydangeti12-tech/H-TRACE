@@ -1,0 +1,3 @@
+classifier,n,accuracy_%,easy_acc_%,hard_acc_%
+Gemini,24,100.0,100.0,100.0
+Keyword baseline,24,62.5,100.0,40.0
